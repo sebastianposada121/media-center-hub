@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+
+# Build output
+dist/
+out-tsc/
+*.tsbuildinfo
+
+# Cachés (vite / angular)
+.vite/
+.angular/
+
+# Python (serve.py del guide)
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Entorno / secretos
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Cobertura
+coverage/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Otros
+Thumbs.db

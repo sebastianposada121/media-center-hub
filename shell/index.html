@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full bg-slate-950 text-slate-100">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaCenter Hub — Shell Host</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              react: '#61dafb',
+              vue: '#42b883',
+              angular: '#dd0031',
+              svelte: '#ff3e00',
+              shell: '#8b5cf6',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    body { min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; }
+  </style>
+</head>
+<body class="h-full font-sans antialiased selection:bg-purple-500 selection:text-white">
+  <script>
+    window.$RefreshReg$ = () => {};
+    window.$RefreshSig$ = () => (type) => type;
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

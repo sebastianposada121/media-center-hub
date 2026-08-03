@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" class="h-full bg-slate-950 text-slate-100">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MFE Chat — Vue 3</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; }
+    .standalone-title { color: #42b883; font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <p class="standalone-title">💬 Vue Chat — Standalone Mode</p>
+  <div id="mfe-chat-root" class="w-full max-w-md h-[500px]"></div>
+  <script type="module">
+    import { mount } from './src/main.js';
+    mount(document.getElementById('mfe-chat-root'));
+  </script>
+</body>
+</html>
