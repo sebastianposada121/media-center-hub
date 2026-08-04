@@ -4,6 +4,8 @@
 
 El objetivo es mostrar una arquitectura real de microfrontends: un *shell host* que integra módulos remotos desarrollados de forma independiente (React, Vue 3, Angular y Svelte), todos comunicándose entre sí y sirviéndose desde un **mismo origen** a través de un proxy gateway.
 
+<img width="1678" height="977" alt="image" src="https://github.com/user-attachments/assets/e6d2641d-7822-4b89-8d6e-40f4ac91a845" />
+
 ## Arquitectura
 
 ```
